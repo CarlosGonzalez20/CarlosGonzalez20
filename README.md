@@ -12,7 +12,7 @@ Egresado de Ingeniería en Sistemas (UMG). Construyo cosas reales: desde e-comme
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | **[American Things](https://american-things.com)** | E-commerce propio en producción. API en VPS Ubuntu con protección DDoS, baneo automático, CORS, GPS y emails automáticos. | React · Node.js · SQLite · Cloudflare |
-| **E-commerce Asiel S.A.** | Proyecto de graduación para farmacéutica guatemalteca. 100/100 en Google Lighthouse. Valorado en Q74,000. | React · Node.js · MongoDB |
+| **[Asiel S.A.](https://asielsa.com)** | Proyecto de graduación para farmacéutica guatemalteca. 100/100 en Google Lighthouse. Valorado en Q74,000. [Ver tesis →](https://drive.google.com/file/d/1Xm2St0IVOWBqFzYUsFDQFpWfmeCd2C7t/view) | React · Node.js · MongoDB |
 | **[HydroSense](https://github.com/CarlosGonzalez20/HydroSense)** | Robot de riego automático con Arduino. Mide humedad, temperatura y pH — riega solo cuando la planta lo necesita. | C++ · Arduino |
 | **[proyIA](https://github.com/CarlosGonzalez20/proyIA)** | Modelo entrenado con EMNIST Balanced integrado en pizarra web. Detecta letras y números dibujados a mano. | Python · TensorFlow · JavaScript |
 | **[proyectoAdmin](https://github.com/CarlosGonzalez20/proyectoAdmin)** | Panel administrativo con gestión de base de datos relacional. | TSQL |
@@ -40,10 +40,3 @@ Egresado de Ingeniería en Sistemas (UMG). Construyo cosas reales: desde e-comme
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-
----
-
-## 📊 Stats
-
-![Carlos's GitHub Stats](https://github-readme-stats.vercel.app/api?username=CarlosGonzalez20&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosGonzalez20&layout=compact&theme=dark&hide_border=true)
